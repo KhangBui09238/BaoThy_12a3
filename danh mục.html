@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh Mục AI - Nguyễn Ngọc Bảo Thy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Sử dụng lại bộ CSS đồng bộ của bạn */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f7f6; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+        
+        header { background-color: #2c3e50; color: white; padding: 1rem 0; position: sticky; top: 0; z-index: 1000; }
+        nav { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #ecf0f1; }
+        nav ul { list-style: none; display: flex; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { text-decoration: none; color: white; font-weight: bold; padding: 5px 10px; border-radius: 4px; transition: background 0.3s; }
+        nav ul li a:hover, nav ul li a.active { background-color: #e74c3c; }
+
+        main { flex: 1; max-width: 1100px; margin: 20px auto; padding: 0 20px; width: 100%; }
+        
+        .media-container { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .section-title { color: #3498db; border-bottom: 2px solid #ecf0f1; padding-bottom: 10px; margin-bottom: 30px; }
+
+        .item-group { margin-bottom: 40px; text-align: center; }
+        .item-label { font-size: 1.2rem; font-weight: bold; color: #2c3e50; margin-bottom: 15px; display: block; text-align: left; }
+        
+        video, audio { width: 100%; max-width: 700px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        audio { height: 50px; }
+
+        footer { background-color: #2c3e50; color: white; text-align: center; padding: 20px 0; margin-top: auto; }
+        .social-links a { color: white; margin: 0 10px; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">MyPortfolio</div>
+            <ul>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="giới thiệu.html">Giới Thiệu</a></li>
+                <li><a href="hoạt động.html">Hoạt Động</a></li>
+                <li><a href="danh mục.html" class="active">Danh Mục</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="media-container">
+            <h2 class="section-title">Sản Phẩm Sáng Tạo AI</h2>
+            
+            <div class="item-group">
+                <span class="item-label"><i class="fas fa-video"></i> Video AI: Đầu bếp chuyên nghiệp</span>
+                <video controls>
+                    <source src="Đầu bếp.mp4" type="video/mp4">
+                    Trình duyệt của bạn không hỗ trợ xem video này.
+                </video>
+                <p style="margin-top: 10px; color: #7f8c8d;">Tên file: Đầu bếp.mv4</p>
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 40px 0;">
+
+            <div class="item-group">
+                <span class="item-label"><i class="fas fa-microphone-alt"></i> Audio AI: Tiếng vang nhà bếp</span>
+                <audio controls>
+                    <source src="Đầu bếp.wav" type="audio/wav">
+                    Trình duyệt của bạn không hỗ trợ nghe âm thanh này.
+                </audio>
+                <p style="margin-top: 10px; color: #7f8c8d;">Tên file: Đầu bếp.wav</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Liên hệ: nguyentuyet.1983dtt@gmail.com</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+        <p style="font-size: 0.8rem; margin-top: 10px;">&copy; 2025 Nguyễn Ngọc Bảo Thy. Designed for Class Project.</p>
+    </footer>
+
+</body>
+</html>
